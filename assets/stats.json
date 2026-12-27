@@ -1,14 +1,13 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "public_repos": 26,
  "followers": 3,
  "stars": 2,
- "contributions": 137,
- "commits": 103,
+ "contributions": 141,
+ "commits": 108,
  "prs": 8,
  "current_streak": 1,
  "longest_streak": 4,
- "first_day": "2025-12-28",
  "days": [
   0,
   0,
@@ -278,15 +277,15 @@
   0,
   0,
   0,
-  2,
-  0,
+  1,
+  1,
   0,
   0,
   19,
   0,
   0,
-  1,
   0,
+  1,
   0,
   0,
   1,
@@ -374,7 +373,8 @@
   0,
   0,
   0,
-  1
+  0,
+  6
  ],
  "languages": [
   [
@@ -397,5 +397,28 @@
    "CSS",
    136476
   ]
+ ],
+ "recent": [
+  {
+   "name": "kakumanuharshithsubrahmanyam-wq.github.io",
+   "description": "Personal portfolio: cybersecurity student, security tools & full-stack projects",
+   "pushed": "2026-12-27T19:07:09Z",
+   "url": "https://github.com/kakumanuharshithsubrahmanyam-wq/kakumanuharshithsubrahmanyam-wq.github.io",
+   "language": "JavaScript"
+  },
+  {
+   "name": "HearthNet",
+   "description": "",
+   "pushed": "2026-12-17T12:57:35Z",
+   "url": "https://github.com/kakumanuharshithsubrahmanyam-wq/HearthNet",
+   "language": ""
+  },
+  {
+   "name": "ModelOps",
+   "description": "Human-governed autonomous ML incident response and recovery platform",
+   "pushed": "2026-12-04T15:12:11Z",
+   "url": "https://github.com/kakumanuharshithsubrahmanyam-wq/ModelOps",
+   "language": "Python"
+  }
  ]
 }
