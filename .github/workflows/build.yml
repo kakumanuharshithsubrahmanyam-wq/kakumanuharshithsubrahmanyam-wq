@@ -1,0 +1,50 @@
+name: Build profile
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - "assets/portrait.png"
+      - ".github/workflows/build.yml"
+  workflow_dispatch:
+  schedule:
+    - cron: "23 3 * * *" # daily: refresh live GitHub stats
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-profile
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet fonttools
+
+      - name: Build animated SVGs with live stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: python tools/build.py
+
+      - name: Commit changed assets
+        run: |
+          git add assets/
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile stats"
+          git push
