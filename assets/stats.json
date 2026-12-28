@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "public_repos": 26,
  "followers": 3,
  "stars": 2,
- "contributions": 137,
- "commits": 103,
+ "contributions": 147,
+ "commits": 114,
  "prs": 8,
- "current_streak": 1,
+ "current_streak": 2,
  "longest_streak": 4,
  "days": [
   0,
@@ -373,12 +373,13 @@
   0,
   0,
   0,
-  1
+  1,
+  11
  ],
  "languages": [
   [
    "Python",
-   3194666
+   3194612
   ],
   [
    "TypeScript",
@@ -386,7 +387,7 @@
   ],
   [
    "JavaScript",
-   272600
+   279052
   ],
   [
    "Java",
@@ -394,14 +395,14 @@
   ],
   [
    "CSS",
-   136476
+   139356
   ]
  ],
  "recent": [
   {
    "name": "kakumanuharshithsubrahmanyam-wq.github.io",
    "description": "Personal portfolio: cybersecurity student, security tools & full-stack projects",
-   "pushed": "2026-12-27T19:07:09Z",
+   "pushed": "2026-12-28T11:33:14Z",
    "url": "https://github.com/kakumanuharshithsubrahmanyam-wq/kakumanuharshithsubrahmanyam-wq.github.io",
    "language": "JavaScript"
   },
