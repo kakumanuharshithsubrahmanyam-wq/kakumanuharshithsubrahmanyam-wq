@@ -36,7 +36,7 @@
 <text class="rise" style="animation-delay:0.10s" x="70" y="72" font-family="'Unbounded', ui-sans-serif, system-ui, sans-serif" font-weight="800" font-size="40" fill="#F4F4F5">LATEST PUSHES</text>
 <rect class="grow" style="animation-delay:0.30s" x="30" y="96" width="540" height="1" fill="rgba(255,255,255,0.08)"/>
 <rect class="grow" style="animation-delay:0.50s" x="30" y="95" width="90" height="3" fill="#D4FF3A"/>
-<text class="fade" x="30" y="128" font-family="'Geist Mono', ui-sans-serif, system-ui, sans-serif" font-weight="400" font-size="14" fill="#8B8B9E" letter-spacing="1.4">LIVE · UPDATED 2026-12-28</text>
+<text class="fade" x="30" y="128" font-family="'Geist Mono', ui-sans-serif, system-ui, sans-serif" font-weight="400" font-size="14" fill="#8B8B9E" letter-spacing="1.4">LIVE · UPDATED 2026-12-29</text>
 <g class="rise" style="animation-delay:0.15s">
   <radialGradient id="tg30_150" cx="100%" cy="0%" r="90%"><stop offset="0" stop-color="#D4FF3A" stop-opacity=".16"/><stop offset="1" stop-color="#D4FF3A" stop-opacity="0"/></radialGradient>
   <rect x="30" y="150" width="540" height="184" rx="22" fill="#0E0E16"/>
@@ -49,7 +49,7 @@
 <text x="100" y="204" font-family="'Unbounded', ui-sans-serif, system-ui, sans-serif" font-weight="500" font-size="24" fill="#F4F4F5">Portfolio site</text>
 <text x="58" y="246" font-family="'Geist', ui-sans-serif, system-ui, sans-serif" font-weight="400" font-size="20" fill="#8B8B9E">Personal portfolio: cybersecurity student,</text><text x="58" y="274" font-family="'Geist', ui-sans-serif, system-ui, sans-serif" font-weight="400" font-size="20" fill="#8B8B9E">security tools &amp; full-stack projects</text>
 <circle cx="64" cy="304" r="6" fill="#D4FF3A"/>
-<text x="80" y="310" font-family="'Geist Mono', ui-sans-serif, system-ui, sans-serif" font-weight="400" font-size="16" fill="#8B8B9E">JavaScript  ·  pushed today</text>
+<text x="80" y="310" font-family="'Geist Mono', ui-sans-serif, system-ui, sans-serif" font-weight="400" font-size="16" fill="#8B8B9E">JavaScript  ·  pushed yesterday</text>
 <circle class="ping" cx="536" cy="194" r="6" fill="none" stroke="#D4FF3A" stroke-width="2"/><circle cx="536" cy="194" r="6" fill="#D4FF3A"/>
 </g><g class="rise" style="animation-delay:0.27s">
   <radialGradient id="tg30_352" cx="100%" cy="0%" r="90%"><stop offset="0" stop-color="#22D3EE" stop-opacity=".16"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
@@ -63,7 +63,7 @@
 <text x="100" y="406" font-family="'Unbounded', ui-sans-serif, system-ui, sans-serif" font-weight="500" font-size="24" fill="#F4F4F5">HearthNet</text>
 <text x="58" y="448" font-family="'Geist', ui-sans-serif, system-ui, sans-serif" font-weight="400" font-size="20" fill="#8B8B9E">No description yet.</text>
 <circle cx="64" cy="478" r="6" fill="#22D3EE"/>
-<text x="80" y="484" font-family="'Geist Mono', ui-sans-serif, system-ui, sans-serif" font-weight="400" font-size="16" fill="#8B8B9E">—  ·  pushed 11 days ago</text>
+<text x="80" y="484" font-family="'Geist Mono', ui-sans-serif, system-ui, sans-serif" font-weight="400" font-size="16" fill="#8B8B9E">—  ·  pushed 12 days ago</text>
 </g><g class="rise" style="animation-delay:0.39s">
   <radialGradient id="tg30_526" cx="100%" cy="0%" r="90%"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".16"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
   <rect x="30" y="526" width="540" height="184" rx="22" fill="#0E0E16"/>
@@ -76,6 +76,6 @@
 <text x="100" y="580" font-family="'Unbounded', ui-sans-serif, system-ui, sans-serif" font-weight="500" font-size="24" fill="#F4F4F5">ModelOps</text>
 <text x="58" y="622" font-family="'Geist', ui-sans-serif, system-ui, sans-serif" font-weight="400" font-size="20" fill="#8B8B9E">Human-governed autonomous ML incident</text><text x="58" y="650" font-family="'Geist', ui-sans-serif, system-ui, sans-serif" font-weight="400" font-size="20" fill="#8B8B9E">response and recovery platform</text>
 <circle cx="64" cy="680" r="6" fill="#8B5CF6"/>
-<text x="80" y="686" font-family="'Geist Mono', ui-sans-serif, system-ui, sans-serif" font-weight="400" font-size="16" fill="#8B8B9E">Python  ·  pushed 24 days ago</text>
+<text x="80" y="686" font-family="'Geist Mono', ui-sans-serif, system-ui, sans-serif" font-weight="400" font-size="16" fill="#8B8B9E">Python  ·  pushed 25 days ago</text>
 </g>
 </svg>
