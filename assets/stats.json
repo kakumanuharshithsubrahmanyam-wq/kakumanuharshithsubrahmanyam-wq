@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31",
- "public_repos": 26,
+ "updated": "2027-01-01",
+ "public_repos": 27,
  "followers": 3,
  "stars": 2,
- "contributions": 148,
- "commits": 115,
+ "contributions": 153,
+ "commits": 119,
  "prs": 8,
- "current_streak": 0,
+ "current_streak": 1,
  "longest_streak": 4,
  "days": [
   0,
@@ -377,12 +377,13 @@
   11,
   1,
   0,
-  0
+  0,
+  5
  ],
  "languages": [
   [
    "Python",
-   3194612
+   3237138
   ],
   [
    "TypeScript",
@@ -403,6 +404,13 @@
  ],
  "recent": [
   {
+   "name": "Counterbait",
+   "description": "",
+   "pushed": "2027-01-01T11:05:00Z",
+   "url": "https://github.com/kakumanuharshithsubrahmanyam-wq/Counterbait",
+   "language": "HTML"
+  },
+  {
    "name": "kakumanuharshithsubrahmanyam-wq.github.io",
    "description": "Personal portfolio: cybersecurity student, security tools & full-stack projects",
    "pushed": "2026-12-29T15:08:33Z",
@@ -415,13 +423,6 @@
    "pushed": "2026-12-17T12:57:35Z",
    "url": "https://github.com/kakumanuharshithsubrahmanyam-wq/HearthNet",
    "language": ""
-  },
-  {
-   "name": "ModelOps",
-   "description": "Human-governed autonomous ML incident response and recovery platform",
-   "pushed": "2026-12-04T15:12:11Z",
-   "url": "https://github.com/kakumanuharshithsubrahmanyam-wq/ModelOps",
-   "language": "Python"
   }
  ]
 }
