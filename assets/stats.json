@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "public_repos": 27,
  "followers": 3,
  "stars": 2,
- "contributions": 153,
- "commits": 119,
+ "contributions": 155,
+ "commits": 121,
  "prs": 8,
  "current_streak": 1,
  "longest_streak": 4,
@@ -378,12 +378,13 @@
   1,
   0,
   0,
-  5
+  7,
+  0
  ],
  "languages": [
   [
    "Python",
-   3237138
+   3251586
   ],
   [
    "TypeScript",
@@ -391,7 +392,7 @@
   ],
   [
    "JavaScript",
-   303994
+   305555
   ],
   [
    "Java",
@@ -404,18 +405,18 @@
  ],
  "recent": [
   {
-   "name": "Counterbait",
-   "description": "",
-   "pushed": "2027-01-01T11:05:00Z",
-   "url": "https://github.com/kakumanuharshithsubrahmanyam-wq/Counterbait",
-   "language": "HTML"
-  },
-  {
    "name": "kakumanuharshithsubrahmanyam-wq.github.io",
    "description": "Personal portfolio: cybersecurity student, security tools & full-stack projects",
-   "pushed": "2026-12-29T15:08:33Z",
+   "pushed": "2027-01-01T14:55:26Z",
    "url": "https://github.com/kakumanuharshithsubrahmanyam-wq/kakumanuharshithsubrahmanyam-wq.github.io",
    "language": "JavaScript"
+  },
+  {
+   "name": "Counterbait",
+   "description": "",
+   "pushed": "2027-01-01T12:54:19Z",
+   "url": "https://github.com/kakumanuharshithsubrahmanyam-wq/Counterbait",
+   "language": "HTML"
   },
   {
    "name": "HearthNet",
